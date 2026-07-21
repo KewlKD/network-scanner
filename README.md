@@ -103,7 +103,7 @@ Reports are stored inside:
 reports/
 ```
 
----
+
 
 ## Technologies Used
 
@@ -115,7 +115,7 @@ reports/
 - pathlib
 - datetime
 
----
+
 
 ## Future Improvements
 
@@ -130,7 +130,7 @@ reports/
 - Docker support
 - GitHub Actions CI/CD
 
----
+
 
 ## Learning Objectives
 
@@ -145,7 +145,7 @@ This project demonstrates:
 - Error handling
 - Clean code practices
 
----
+
 
 ## Disclaimer
 

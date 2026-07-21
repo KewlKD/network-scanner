@@ -16,7 +16,7 @@ A Python-based network asset reporting tool that processes authorized scan resul
 ## Project Structure
 
 ```
-network-asset-scanner/
+network_scanner/
 │
 ├── main.py
 ├── scanner.py

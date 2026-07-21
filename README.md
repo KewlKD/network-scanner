@@ -1,4 +1,4 @@
-# Network Asset Scanner
+# Network Scanner
 
 A Python-based network asset reporting tool that processes authorized scan results and generates professional reports in multiple formats.
 

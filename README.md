@@ -2,10 +2,6 @@
 
 A Python-based network asset reporting tool that processes authorized scan results and generates professional reports in multiple formats.
 
-> **Note:** This project is intended for educational purposes and for use only on systems you own or have explicit authorization to assess.
-
----
-
 ## Features
 
 - Parse scan results
@@ -67,7 +63,7 @@ HTML report: reports/scan_report.html
 
 ---
 
-## Example Data,use your ip host
+## Example Data (use your host)
 
 ```python
 scan_data = [
